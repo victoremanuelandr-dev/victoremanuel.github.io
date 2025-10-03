@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>GTA</title>
+
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body { 
+        height: 100%; 
+        font-family: Verdana, sans-serif;
+        background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAACoCAMAAABt9SM9AAAAA1BMVEUAAACnej3aAAAAR0lEQVR4nO3BAQEAAACCIP+vbkhAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO8GxYgAAb0jQ/cAAAAASUVORK5CYII=);
+         background-size: cover; 
+    }
+
+    @font-face {
+      font-family: 'Pricedown-Bl';
+      src: url('./fonts/Pricedown-Bl.woff2') format('woff2'),
+      url('./fonts/Pricedown-Bl.woff') format('woff'),
+      url('./fonts/Pricedown-Bl.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+  
+
+    .wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+
+    .cabecalho {
+      font-family: Pricedown-Bl;
+      background-color: #000000;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+
+
+    .menu {
+
+      background-color: #000000;
+
+      padding: 15px;
+
+      text-align: center;
+
+    }
+
+.menu a:hover{
+  background-color: #fff;
+  color: #000000;
+}
+
+    .menu a {
+
+      color: rgb(255, 255, 255);
+
+      text-decoration: none;
+
+      margin: 10px;
+
+      font-weight: bold;
+
+    }
+
+
+
+    .corpo {
+   
+      color: white;
+      flex: 1;
+
+      max-width: 800px;
+
+      margin: 30px auto;
+
+      background-color: rgb(0, 0, 0);
+
+      padding: 30px;
+
+      box-shadow: 0 0 10px rgb(255, 255, 255);
+      color: wh;
+      border-radius: 1%;
+
+    }
+
+    .corpo img{
+      padding: 20px;
+    }
+    .corpo h2{
+      padding: 2px;
+      margin: 0 0;
+      font-family: Pricedown-Bl;
+      font-size: 35px;
+    }
+
+    .corpo h1{
+       font-family: Pricedown-Bl;
+       font-size:50px;
+    }
+    .corpo p{
+      font-family: Helvetica, sans-serif;
+      font-size: large;
+    }
+
+
+
+    .rodape {
+
+      background-color: #000000;
+
+      color: rgb(255, 250, 250);
+
+      text-align: center;
+
+      padding: 20px;
+
+    }
+      span {
+      display: block;
+      font-size: 50px;
+      color: #188f26;
+      text-shadow: 3px 3px 6px #122411;
+    }
+
+
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+  gap: 15px; /* espaço entre as imagens */
+  max-width: 800px;
+  margin: 0 auto; /* centraliza na tela */
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.galeria img:hover{
+  transform: scale(1.1);
+  transition: transform 0.5s ease;
+}
+
+    button {
+  background-color: #111;       /* fundo preto */
+  color: #fff !important;                 /* texto branco */
+  border: 1px solid #fff !important;     /* borda branca */
+  padding: 10px 25px;           /* espaçamento interno */
+  font-size: 16px;              /* tamanho da fonte */
+  font-weight: bold;            /* texto em negrito */
+  border-radius: 4px;           /* cantos levemente arredondados */
+  cursor: pointer;              /* cursor de mão */
+  transition: all 0.3s ease;    /* animação suave */
+  margin: 10px;
+  text-decoration: none;        /* remove sublinhado */
+    }
+    button:link,
+    button:visited,
+    button:active{
+  color: rgb(0, 0, 0) !important;
+    }
+
+
+    button:hover{
+   background-color: #fff !important;      /* fundo branco no hover */
+   color: #111;                  /* texto preto no hover */
+    }
+    /* animação do brilho */
+
+.card {
+  width: 663px;
+  height: 912px;
+  margin: 1rem auto;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+  .card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+}
+
+.card-front {
+
+}
+
+.card-back {
+
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.card img{
+    border-radius: 0.5rem;
+
+}
+
+</style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="cabecalho">
+      <h1>Grand Theft Auto 
+        <span>V</span>
+      </h1>
+    </div>
+
+   <div class="menu">
+      <a href="index.html">GTA SA</a>
+      <a href="GTA IV.html">GTA IV</a>
+      <a href="GTA5.html">GTA V</a>
+    </div>
+
+    <div class="corpo">
+      <h1>Grand Theft Auto: V</h1>
+      <button onclick="site()">🛒 Comprar Agora</button>  <button onclick="site()"> ASSISTA AO TRAILER</button>
+    <div>
+
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front"><img src="https://upload.wikimedia.org/wikipedia/pt/8/80/Grand_Theft_Auto_V_capa.png" alt="" width="700" height="912"></div>
+          <div class="card-back"><img src="https://i.pinimg.com/736x/56/33/6e/56336e1ad0528ad9708845ab33bc3911.jpg" alt="" width="700"height="912">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h2>
+     Boas-vindas a Los Santos</h2>
+    <p>Quando um tratante inexperiente, um ladrão de bancos aposentado e um psicopata aterrorizante se envolvem com algumas das figuras mais assustadoras e problemáticas do submundo do crime, do governo dos EUA e da indústria do entretenimento, eles precisam realizar uma série de golpes ousados para sobreviver em uma cidade implacável onde não podem confiar em ninguém, nem mesmo um no outro. <br> 
+    <br>Os jogadores de GTAV no PC podem migrar o progresso do Modo História e os personagens e progresso atuais do GTA Online para a nova versão aprimorada. Jogadores no PlayStation 4 ou Xbox One também podem transferir tanto o progresso do Modo História quanto do GTA Online para o PlayStation 5 e Xbox Series X|S com uma migração única.
+     </p>
+  </div>
+
+  <h2>Imagens</h2>
+
+  <div class="galeria">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn12fBD7wBDhaR5WTNl6tsVknRymEWdSBqpg06h11VGPI-l27Bme0-CKvTEjQZzbTe3rw&usqp=CAU" alt="">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2YGv-0EzLrDRdvG6uWAx4iBk12x32r5VHY9M7bbVAwku8wv2TXeVb2oSF2ad6g4pgmQU&usqp=CAU" alt="">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThpJmR5yv_fKePdeiaZnVjYNZKqyXFARy26rQ52m9j1f18ouW3E30tdT5wWbCKzV5N70M&usqp=CAU" alt="">
+    <img src="https://files.tecnoblog.net/wp-content/uploads/2021/02/v_hunt_2880x1800-scaled-e1614438580814-1536x864.jpg" alt="">
+  </div>
+    
+
+  <div class="rodape">
+    <p>Desenvolvedor:Rockstar games <br><br> Plataforma:PS3, Xbox One, PC, PS3, Xbox 360,<br>
+    <br> Data de Lançamento:Setembro 17, 2013<br></p>
+  </div>
+
+  <script>
+    function site(){
+    window.location.href = "https://www.rockstargames.com/br/gta-v?info=order";
+      window.location.href = "https://www.youtube.com/shorts/oMwnHRMk9Fs?t=15&feature=share";
+    }
+  </script>
+
+</body>
+<h1 style="text-align: center;">DESENVOLVEDOR DO SITE <span onclick="ig()" style="cursor: pointer;
+">VICTOR 2° 1</span></h1>
+</html>

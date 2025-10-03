@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>GTA</title>
+
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body { 
+        height: 100%; 
+        font-family: Verdana, sans-serif;
+        background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAACoCAMAAABt9SM9AAAAA1BMVEUAAACnej3aAAAAR0lEQVR4nO3BAQEAAACCIP+vbkhAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO8GxYgAAb0jQ/cAAAAASUVORK5CYII=);
+         background-size: cover; 
+    }
+
+    @font-face {
+      font-family: 'Pricedown-Bl';
+      src: url('./fonts/Pricedown-Bl.woff2') format('woff2'),
+      url('./fonts/Pricedown-Bl.woff') format('woff'),
+      url('./fonts/Pricedown-Bl.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+  
+
+    .wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+
+    .cabecalho {
+      font-family: Pricedown-Bl;
+      background-color: #000000;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+
+
+    .menu {
+
+      background-color: #000000;
+
+      padding: 15px;
+
+      text-align: center;
+
+    }
+
+.menu a:hover{
+  background-color: #fff;
+  color: #000000;
+}
+
+    .menu a {
+
+      color: rgb(255, 255, 255);
+
+      text-decoration: none;
+
+      margin: 10px;
+
+      font-weight: bold;
+
+    }
+
+
+
+    .corpo {
+   
+      color: white;
+      flex: 1;
+
+      max-width: 800px;
+
+      margin: 30px auto;
+
+      background-color: rgb(0, 0, 0);
+
+      padding: 30px;
+
+      box-shadow: 0 0 10px rgb(255, 255, 255);
+      color: wh;
+      border-radius: 1%;
+
+    }
+
+    .corpo img{
+      padding: 20px;
+    }
+    .corpo h2{
+      padding: 2px;
+      margin: 0 0;
+      font-family: Pricedown-Bl;
+      font-size: 35px;
+    }
+
+    .corpo h1{
+       font-family: Pricedown-Bl;
+       font-size:50px;
+    }
+
+
+
+    .rodape {
+
+      background-color: #000000;
+
+      color: rgb(255, 250, 250);
+
+      text-align: center;
+
+      padding: 20px;
+
+    }
+      span {
+      display: block;
+      font-size: 50px;
+      color: #ffcc00;
+      text-shadow: 3px 3px 6px #8d6868;
+    }
+
+
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+  gap: 15px; /* espaço entre as imagens */
+  max-width: 800px;
+  margin: 0 auto; /* centraliza na tela */
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.galeria img:hover{
+  transform: scale(1.1);
+  transition: transform 0.5s ease;
+}
+
+    button {
+  background-color: #111;       /* fundo preto */
+  color: #fff !important;                 /* texto branco */
+  border: 1px solid #fff !important;     /* borda branca */
+  padding: 10px 25px;           /* espaçamento interno */
+  font-size: 16px;              /* tamanho da fonte */
+  font-weight: bold;            /* texto em negrito */
+  border-radius: 4px;           /* cantos levemente arredondados */
+  cursor: pointer;              /* cursor de mão */
+  transition: all 0.3s ease;    /* animação suave */
+  margin: 10px;
+  text-decoration: none;        /* remove sublinhado */
+    }
+    button:link,
+    button:visited,
+    button:active{
+  color: rgb(0, 0, 0) !important;
+    }
+
+
+    button:hover{
+   background-color: #fff !important;      /* fundo branco no hover */
+   color: #111;                  /* texto preto no hover */
+    }
+    /* animação do brilho */
+
+.card {
+  width: 663px;
+  height: 912px;
+  margin: 1rem auto;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+  .card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+}
+
+.card-front {
+
+}
+
+.card-back {
+
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.card img{
+    border-radius: 0.5rem;
+
+}
+
+</style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="cabecalho">
+      <h1>Grand Theft Auto 
+        <span>San Andreas</span>
+      </h1>
+    </div>
+
+    <div class="menu">
+      <a href="index.html">GTA SA</a>
+      <a href="GTA IV.html">GTA IV</a>
+      <a href="GTA5.html">GTA V</a>
+    </div>
+
+    <div class="corpo">
+      <h1>Grand Theft Auto: San Andreas</h1>
+      <button onclick="site()">🛒 Comprar Agora</button>
+    <div>
+
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front"><img src="https://cdn.selectgame.net/wp-content/uploads/2023/08/GTA-San-Andreas-Stories-002.jpg" alt="" width="700" height="912"></div>
+          <div class="card-back"><img src="https://i.pinimg.com/236x/e8/ff/59/e8ff59b8f2a76415d106e235e65c210f.jpg" alt="" width="700"height="912">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h2>Game Description</h2>
+    <p>Há 5 anos, Carl Johnson fugiu das pressões da vida em Los Santos, San Andreas... uma cidade que se destruía com gangues, drogas e corrupção, onde estrelas de cinema e milionários fazem o melhor que podem para evitar traficantes e bandidos. <br> É o começo dos anos 90. Carl volta para casa. A sua mãe foi assassinada, a sua família ruiu e seus amigos de infância estão todos indo em direção ao desastre. <br>
+    Para piorar tudo, dois policiais corruptos armaram para que ele fosse acusado de homicídio. CJ é forçado a embarcar numa jornada que o levará por todo o estado de San Andreas para salvar sua família e assumir o controle das ruas.</p>
+  </div>
+
+  <h2>Imagens</h2>
+
+  <div class="galeria">
+    <img src="https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/9b8a9636519a343c04f860eb6f0c22d3.jpg" alt="">
+    <img src="https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/99efb826b071747efc32fa9a14117e99.jpg" alt="">
+    <img src="https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/a861733e3625e0d409df25aee50d5273.jpg" alt="">
+    <img src="https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/bb5e5e25e29046535aba405ad47bb826.jpg" alt="">
+  </div>
+    
+
+  <div class="rodape">
+    <p>Desenvolvedor:Rockstar North <br><br> Plataforma:PS4, Xbox One, PC, PS3, Xbox 360, Mac, iOS, PS2, Android, Xbox,Kindle, Windows Phone.<br>
+    <br> Data de Lançamento:26 de outubro de 2004 <br></p>
+  </div>
+
+  <script>
+    function site(){
+    window.location.href = "https://store.rockstargames.com/game/buy-gta-san-andreas?_gl=1*99km9l*_ga*MzkyMzEwODYwLjE3NTgyODAyMDQ.*_ga_PJQ2JYZDQC*czE3NTg4MjA4NzAkbzgkZzEkdDE3NTg4MjMxODMkajYwJGwwJGgw"; 
+    }
+
+    function ig(){
+    window.location.href = "https://www.instagram.com/victor_emanuel.31/#"; 
+    }
+
+  </script>
+
+</body>
+<h1 style="text-align: center;">DESENVOLVEDOR DO SITE <span onclick="ig()" style="cursor: pointer;
+">VICTOR 2° 1</span></h1>
+</html>
